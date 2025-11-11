@@ -1,0 +1,722 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tailwind task</title>
+    <link rel="stylesheet" href="./tailwind.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+</head>
+
+<body class="relative">
+
+    <header class="h-20 w-full border-1 bg-white border-gray-300 fixed top-0 z-25">
+        <div class="absolute left-20 top-3"> <img src="./logo-light.svg" alt=""></div>
+        <ul type="none"
+            class="w-125 absolute left-100 top-5 text-black flex items-center justify-evenly  text-[17px] mt-1 cursor-pointer">
+            <li class="text-blue-500">Home</li>
+            <li class="hover:text-blue-700">Features</li>
+            <li class=" hover:text-blue-700"><select name="Pages" id="">
+                    <option value="1" class="text-black ">Pages</option>
+                    <option value="1" class="text-black ">Blog Grids</option>
+                    <option value="2" class="text-black ">Blog Details</option>
+                    <option value="3" class="text-black ">404 Eror</option>
+                    <option value="4" class="text-black ">Sign in</option>
+                    <option value="5" class="text-black ">Sign up</option>
+                </select>
+            </li>
+            <li class="hover:text-blue-700">Support</li>
+        </ul>
+        <div class=" h-15 w-100  mt-[13px] absolute right-0 text-white mt-2">
+            <button class="h-13 w-30 bg-blue-700 rounded-sm ">Sign In</button>
+            <button class="h-13 w-30 bg-gray-700  ml-[20px] rounded-sm">Sign Up</button>
+            <i class="fa-regular fa-moon ml-[20px] text-[black]  text-[25px]"></i>
+        </div>
+    </header>
+    <!-- section-1........................................................................... -->
+    <section id="one" class="h-[800px] w-full bg-gray-100 bg-linear-to-rt
+ from-white-900 to-blue-300  relative top-20">
+
+        <img src="./image-1 (1).jpg" class="absolute bottom-48 right-10">
+
+        <div
+            class="h-105 w-96 bg-[#D7DDF9]  backdrop-blur-[6px] opacity-[0.5] border-1 border-gray-100  absolute bottom-42 right-64 z-[12]">
+            <!-- blank<div class="border-primary/10 bg-primary/5 absolute -top-6 -right-6 -z-10 h-full w-full border backdrop-blur-[6px] dark:border-white/10 dark:bg-white/10"></div> -->
+        </div>
+
+        <img src="./image2.jpg" alt="" class="absolute bottom-37 right-75 z-[15]">
+
+        <ul class=" list-disc h-10 w-70 bg-blue-200  text-center rounded-full pt-2 absolute top-45 left-8">
+            <li class="text-blue-500"> Tailwind Template for Startups</li>
+        </ul>
+
+        <div class="h-70 w-130 absolute bottom-60 left-8">
+            <h1 class="text-[50px] leading-[60px] font-bold ">Digital Solutions for Your <span
+                    class="underline decoration-1">Business</span></h1>
+            <p class="text-gray-400 mt-5">Handcrafted Tailwind CSS template for your next - Startup, Business, Agency or
+                SaaS Website. Comes with refreshing design and everything you need to kickstart your next web project.
+            </p>
+            <button
+                class="h-12 w-40 rounded-sm bg-blue-700 text-white absolute bottom-0 cursor-pointer hover:bg-blue-500">Get
+                Started <i class="fa-solid fa-arrow-right" style="color: #ffffff;"></i></button>
+            <div class=" cursor-pointer hover:text-blue-700"> <button
+                    class="absolute bottom-3 left-50 cursor-pointer hover:text-blue-700"><i
+                        class="fa-solid fa-play hover:text-blue-700"></i> How it Work</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- section-2........................................................................... -->
+    <section id="two" class="h-[1100px] w-[100%]  relative top-20">
+        <div class="h-30 w-120  absolute top-20 text-[100px] font-black ml-110 text-blue-500 opacity-[0.1]">FEATURES
+        </div>
+        <h1
+            class="h-40 w-165  absolute top-43 text-[50px] text-center font-semibold ml-90 text-black-950 bg-white opacity-[0.6] leading-[60px]">
+            Our Unique & Awesome Core Features</h1>
+        <p class="h-40 w-150  absolute top-80 text-[16px] text-center ml-100 text-gray-600">Lorem ipsum dolor sit amet,
+            consectetur adipiscing elit. In convallis tortor eros. Donec vitae tortor lacus. Phasellus aliquam ante in
+            maximus</p>
+
+        <!-- cards..................................... -->
+        <div id="card-container" class="h-80 w-full  absolute   top-100 flex justify-evenly ">
+            <div id="card1" class="h-70 w-90  mt-6 ">
+
+                <div class="h-25 w-25 bg-blue-100 rounded-full text-center mt-2 ml-32
+                 hover:bg-blue-500 hover:text-white">
+                    <i class="fa-solid fa-chart-simple mt-7  text-[40px] text-[blue]  hover:text-white"></i>
+                </div>
+
+                <h4 class="text-[30px] font-semibold mt-6 ml-10">Crafted for Startups</h4>
+
+                <p class="w-90 text-center  text-gray-600 mt-5">Lorem ipsum dolor sit amet, consectetur adipiscing
+                    elit. In convallis tortor.</p>
+            </div>
+
+            <div id="card2" class="h-70 w-90  mt-6 ">
+
+                <div class="h-25 w-25 bg-blue-100 rounded-full text-center mt-2 ml-32 hover:bg-blue-500 text-white-500">
+                    <i class="fa-solid fa-layer-group mt-7 text-[40px]  text-[blue]  hover:text-white"></i>
+                </div>
+
+                <h4 class="text-[30px] font-semibold mt-6 ml-10">High-quality Design</h4>
+
+                <p class="w-90 text-center  text-gray-600 mt-5">Lorem ipsum dolor sit amet, consectetur adipiscing
+                    elit. In convallis tortor.</p>
+            </div>
+
+            <div id="card3" class="h-70 w-90  mt-6 ">
+
+                <div class="h-25 w-25 bg-blue-100 rounded-full text-center mt-2 ml-32 hover:bg-blue-500 text-white-500">
+                    <i class="fa-solid fa-border-all mt-7 text-[40px]  text-[blue]  hover:text-white"></i>
+                </div>
+
+                <h4 class="text-[30px] font-semibold mt-6 ml-10">All Essential Sections</h4>
+
+                <p class="w-90 text-center  text-gray-600 mt-5">Lorem ipsum dolor sit amet, consectetur adipiscing
+                    elit. In convallis tortor.</p>
+            </div>
+
+        </div>
+
+
+        <div id="card-container2" class="h-80 w-full absolute   top-180 flex justify-evenly ">
+            <div id="card4" class="h-70 w-90  mt-6 ">
+
+                <div class="h-25 w-25 bg-blue-100 rounded-full text-center mt-2 ml-32 hover:bg-blue-500 text-white-500">
+                    <i class="fa-solid fa-gauge  mt-7 text-[40px]  text-[blue]  hover:text-white"></i>
+                </div>
+
+                <h4 class="text-[30px] font-semibold mt-6 ml-15">Speed Optimized</h4>
+
+                <p class="w-90 text-center  text-gray-600 mt-5 ml-1">Lorem ipsum dolor sit amet, consectetur adipiscing
+                    elit. In convallis tortor.</p>
+            </div>
+
+            <div id="card5" class="h-70 w-90 mt-6 ">
+
+                <div class="h-25 w-25 bg-blue-100 rounded-full text-center mt-2 ml-32 hover:bg-blue-500 text-white-500">
+                    <i class="fa-brands fa-intercom mt-7 text-[40px]  text-[blue]  hover:text-white"></i>
+                </div>
+
+                <h4 class="text-[30px] font-semibold mt-6 ml-14">Fully Customizable</h4>
+
+                <p class="w-90 text-center  text-gray-600 mt-5 ml-2">Lorem ipsum dolor sit amet, consectetur adipiscing
+                    elit. In convallis tortor.</p>
+            </div>
+
+            <div id="card6" class="h-70 w-90  mt-6 ">
+
+                <div class="h-25 w-25 bg-blue-100 rounded-full text-center mt-2 ml-32 hover:bg-blue-500 text-white-500">
+                    <i class="fa-solid fa-rotate mt-7 text-[40px]  text-[blue]  hover:text-white"></i>
+                </div>
+
+                <h4 class="text-[30px] font-semibold mt-6 ml-17">Regular Updates</h4>
+
+                <p class="w-90 text-center  text-gray-600 mt-5">Lorem ipsum dolor sit amet, consectetur adipiscing
+                    elit. In convallis tortor.</p>
+            </div>
+
+        </div>
+
+    </section>
+    <!-- section-3........................................................................... -->
+    <section id="three" class="h-310 w-full relative">
+
+        <div class="h-30 w-150  absolute top-20 text-[100px] font-black ml-110 text-blue-500 opacity-[0.1]">ABOUT US
+        </div>
+        <h1
+            class="h-40 w-150  absolute top-43 text-[59px] text-center font-semibold ml-100 text-black-950 bg-white opacity-[0.6] leading-[60px]">
+            Know Details About Our Company</h1>
+
+        <p class="h-40 w-150  absolute top-80 text-[16px] text-center ml-100 text-gray-600">Lorem ipsum dolor sit amet,
+            consectetur adipiscing elit. In convallis tortor eros. Donec vitae tortor lacus. Phasellus aliquam ante in
+            maximus</p>
+
+        <div class="h-180 w-300 bg-[#FEFEFE] absolute top-110 left-20">
+
+            <div class="h-25 w-full  flex justify-center">
+                <div
+                    class="border-b-1 h-25 w-[350px] text-center pt-9 text-lg font-semibold hover:text-blue-700 hover:border-b-2">
+                    About Us</div>
+                <div
+                    class="h-25 w-[350px] text-center font-semibold border-b-1 border-solid border-black-50   pt-9 hover:text-blue-700 hover:border-b-2">
+                    Our Mission</div>
+                <div
+                    class="h-25 w-[350px] text-center font-semibold border-b-1 border-solid border-black-50 pt-9 hover:text-blue-700 hover:border-b-2">
+                    Our Vission</div>
+            </div>
+
+
+            <img src="./image-1 (1).jpg" class="absolute top-40 left-17">
+
+            <div
+                class="h-100 w-80 bg-[#F4F5FC] backdrop-blur-[16px] opacity-[0.4] border-1  absolute bottom-29 left-60 z-[12]">
+                <!-- blank -->
+            </div>
+
+            <img src="./three-image-2 (2).jpg" alt="" class="absolute bottom-25 left-65 z-[15]">
+
+            <div class="h-100 w-120 absolute top-60 right-22">
+
+                <h1 class="text-[40px] font-bold leading-13 ">We are Creative Digital Agency Based in USA</h1>
+
+                <p class="mt-10 text-gray-700 ">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce
+                    condimentum sapien ac leo cursus dignissim. In ac lectus vel orci accumsan ultricies at in libero
+                    accumsan. <br><br>
+
+                    Phasellus ex massa, facilisis ac vestibulum eget, ultrices quis nulla. Integer vitae magna lacus.
+                    Sed venenatis auctor dolor.
+                    <br><br>
+                    Phasellus ex massa, facilisis ac vestibulum eget, ultrices quis nulla. Integer vitae magna lacus.
+                    Sed venenatis auctor dolor.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+    <!-- section-4........................................................................... -->
+    <section id="four" class="h-230 w-full relative">
+
+        <div class="h-30 w-150  absolute top-10 text-[100px] font-black ml-105 text-blue-500 opacity-[0.1]">OUR TEAM
+        </div>
+        <h1
+            class="h-40 w-165  absolute top-32 text-[50px] text-center font-bold ml-90 text-black-950 bg-white opacity-[0.6] leading-[60px]">
+            Meet With Our Creative Dedicated Team</h1>
+        <p class="h-40 w-150  absolute top-70 text-[16px] text-center ml-97 text-gray-600">Lorem ipsum dolor sit amet,
+            consectetur adipiscing elit. In convallis tortor eros. Donec vitae tortor lacus. Phasellus aliquam ante in
+            maximus</p>
+
+        <div id="img-container" class="h-125 w-300 absolute bottom-0 left-20 flex justify-center gap-10">
+
+            <div class="h-120 w-80 ">
+                <img src="./olivia.jpg" alt="" class="rounded-[5px]">
+                <h4 class="text-[30px] font-semibold text-center mt-7">Olivia Andrium</h4>
+                <h6 class="text-center  text-gray-600">Project Manager</h6>
+            </div>
+
+            <div class="h-120 w-80 ]">
+                <img src="./jemse.jpg" alt="" class="rounded-[5px]">
+                <h4 class="text-[30px] font-semibold text-center mt-7">Olivia Andrium</h4>
+                <h6 class="text-center  text-gray-600">Project Manager</h6>
+            </div>
+
+            <div class="h-120 w-80">
+                <img src="./avi.jpg" alt="" class="rounded-[5px]">
+                <h4 class="text-[30px] font-semibold text-center mt-7">Olivia Andrium</h4>
+                <h6 class="text-center  text-gray-600">Project Manager</h6>
+            </div>
+
+
+
+
+        </div>
+
+    </section>
+    <!-- section-5........................................................................... -->
+    <section id="fIVE" class="h-340 w-full  relative">
+
+        <div class="h-30 w-150  absolute top-20 text-[100px] font-black ml-100 text-blue-500 opacity-[0.1]">PORTFOLIO
+        </div>
+        <h1
+            class="h-40 w-150  absolute top-43 text-[59px] text-center font-semibold ml-100 text-black-950 bg-white opacity-[0.6] leading-[60px]">
+            Explore Our Latest Case left Studies
+        </h1>
+
+        <p class="h-40 w-150  absolute top-80 text-[16px] text-center ml-100 text-gray-600">Lorem ipsum dolor sit amet,
+            consectetur adipiscing elit. In convallis tortor eros. Donec vitae tortor lacus. Phasellus aliquam ante in
+            maximus</p>
+
+        <div id="img-div" class="h-[900px] w-[1288px]  absolute bottom-0 left-5">
+            <ul class=" flex items-center justify-center gap-20 font-semibold cursor-pointer">
+                <li><u>All</u></li>
+                <li>Branding Strategy</li>
+                <li>Digital Experiences</li>
+                <li>e-Commerce</li>
+            </ul>
+
+            <img src="./leaf.jpg" alt="leaf" class="w-206 h-80  absolute top-19 left-2">
+            <img src="./mobile.jpg" alt="mobile" class="h-170 w-100 absolute top-20 right-0 right-2">
+            <img src="./bottle.jpg" alt="bottle" class="w-98 h-80 absolute bottom-35 left-2">
+            <img src="./laptop.jpg" alt="laptop" class="w-98 h-80 absolute bottom-35 left-109">
+            <button
+                class="h-15 w-60 bg-blue-700 absolute bottom-0 left-140 text-white rounded-sm cursor-pointer hover:bg-blue-600">See
+                More Project <i class="fa-solid fa-arrow-right text-white"></i></button>
+        </div>
+    </section>
+    <!-- section-6........................................................................... -->
+    <section id="six" class="h-250 w-full  relative">
+
+        <div class="h-30 w-150  absolute top-20 text-[100px] font-black ml-90 text-blue-500 opacity-[0.1]">
+            TESTIMONIAL
+        </div>
+        <h1
+            class="h-40 w-150  absolute top-43 text-[59px] text-center font-semibold ml-100 text-black-950 bg-white opacity-[0.6] leading-[60px]">
+            What Our Clients Say About Us
+        </h1>
+
+        <p class="h-40 w-150  absolute top-80 text-[16px] text-center ml-100 text-gray-600">
+            Lorem ipsum dolor sit amet,
+            consectetur adipiscing elit. In convallis tortor eros. Donec vitae tortor lacus. Phasellus aliquam ante in
+            maximus</p>
+
+        <div id="denial"
+            class="h-[560px] w-[1170px]  bg-[#F5F7FE] absolute bottom-0 left-20">
+
+            <div class="h-100 w-96 bg-[#F1F2FB] border-2 border-solid border-sky-50 absolute bottom-20 right-15">
+                <!-- blank -->
+            </div>
+            <img src="./denial.jpg" alt="" class="absolute right-22 bottom-16">
+            <div id="denial-bio" class="h-[280px] w-[540px]  absolute top-30 left-15">
+                <p class="text-gray-700 text-[25px]">“Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce
+                    condimentum sapien ac leo cursus dignissim. In ac lectus vel orci accumsan ultricies at in libero
+                    accumsan Lorem Ipsum has been the industry's standard </p>
+
+                <h4 class="text-[22px] font-semibold absolute bottom-7 ">Deniyal Shifer</h4>
+                <h6 class="text-base text-gray-700 absolute bottom-0">Founder @democompany.</h6>
+
+            </div>
+
+            <div id="icon" class="absolute bottom-20 left-15 flex gap-10">
+                <div class="h-[40px] w-[40px] rounded-full bg-blue-200 cursor-pointer hover:bg-blue-600 ">
+                    <i class="fa-solid fa-arrow-left text-blue-700 text-center pt-3 pl-3 hover:text-white"></i>
+                </div>
+                <div class="h-[40px] w-[40px] rounded-full bg-blue-200 cursor-pointer hover:bg-blue-600      ">
+                    <i class="fa-solid fa-arrow-right text-blue-700 text-center pt-3 pl-3 hover:text-white"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- section-7........................................................................... -->
+    <section id="seven" class="h-[500px] w-full  relative">
+
+        <h1 class="h-40 w-150  absolute top-20 text-[43px] text-center font-bold ml-100 text-black-950  leading-[60px]">
+            Trusted by Global Brands
+        </h1>
+
+        <p class="h-40 w-150  absolute top-40 text-[16px] text-center ml-100 text-gray-600">
+            Lorem ipsum dolor sit amet,
+            consectetur adipiscing elit. In convallis tortor eros. Donec vitae tortor lacus. Phasellus aliquam ante in
+            maximus</p>
+
+        <div id="brand"
+            class="h-60 w-320 border-b-2 border-gray-100 absolute bottom-5 left-8 flex items-center justify-evenly cursor-pointer">
+            <img src="./uideck-2.svg" alt="">
+            <img src="./tailadmin-2.svg" alt="">
+            <img src="./graygrids-2.svg" alt="">
+            <img src="./lineicons-2.svg" alt="">
+            <img src="./plainadmin-2.svg" alt="">
+
+        </div>
+    </section>
+    <!-- section-8........................................................................... -->
+    <section id="eight" class="h-330 w-full relative">
+        <div class="h-30 w-200  absolute top-20 text-[100px] font-black ml-85 text-blue-500 opacity-[0.1]">
+            PRICING PLAN
+        </div>
+        <h1
+            class="h-40 w-150  absolute top-43 text-[59px] text-center font-semibold ml-100 text-black-950 bg-white opacity-[0.6] leading-[60px]">
+            What Our Clients Say About Us
+        </h1>
+
+        <p class="h-40 w-150  absolute top-80 text-[16px] text-center ml-100 text-gray-600">
+            Lorem ipsum dolor sit amet,
+            consectetur adipiscing elit. In convallis tortor eros. Donec vitae tortor lacus. Phasellus aliquam ante in
+            maximus</p>
+
+        <!-- grid..................................................... -->
+
+        <div id="grid"
+            class="h-180 w-320 bg-[#FAFAFA]  absolute top-115 left-8 bg-[#F5F7FE] grid grid-cols-3 grid-rows-5 ">
+
+            <!-- row-1.............................................. -->
+
+            <div class="border-b-1 border-r-1 pt-8">
+                <h1 class=" text-[30px] text-center font-bold   leading-[60px]">
+                    Free
+                </h1>
+                <p class="  text-[16px] text-center text-gray-600">
+                    The most basic plan
+                </p>
+            </div>
+            <div class="border-b-1 border-r-1 pt-8">
+                <h1 class=" text-[30px] text-center font-bold   leading-[60px]">
+                    Basic
+                </h1>
+                <p class="  text-[16px] text-center text-gray-600">
+                    The most basic plan
+                </p>
+            </div>
+            <div class="border-b-1 border-r-1 pt-8">
+                <h1 class=" text-[30px] text-center font-bold   leading-[60px]">
+                    Premium
+                </h1>
+                <p class="  text-[16px] text-center text-gray-600">
+                    The most basic plan
+                </p>
+            </div>
+            <!-- row-2.............................................. -->
+
+            <div class=" border-b-1 border-r-1 pt-2">
+                <h1 class=" text-[30px] text-center font-bold   leading-[60px]">
+                    $ <span class="text-[60px]">0</span>/month
+                </h1>
+                <p class="  text-[16px] text-center text-gray-600">
+                    Lorem ipsum dolor sit ametion <br> consectetur adipisc elit.
+                </p>
+            </div>
+            <div class="border-b-1 border-r-1 pt-2">
+                <h1 class=" text-[30px] text-center font-bold   leading-[60px]">
+                    $ <span class="text-[60px]">29</span>/month
+                </h1>
+                <p class="  text-[16px] text-center text-gray-600">
+                    Lorem ipsum dolor sit ametion <br> consectetur adipisc elit.
+                </p>
+            </div>
+            <div class="border-b-1 pt-2">
+                <h1 class=" text-[30px] text-center font-bold   leading-[60px]">
+                    $ <span class="text-[60px]">99</span>/month
+                </h1>
+                <p class="  text-[16px] text-center text-gray-600">
+                    Lorem ipsum dolor sit ametion <br> consectetur adipisc elit.
+                </p>
+            </div>
+            <!-- row-3.............................................. -->
+            <div class="border-r-1 pt-10 text-center row-span-3 ">
+                <ul class="h-60  text-[25px] text-start pl-10 text-gray-700">
+                    <li><i class="fa-solid fa-check text-green-600"></i>300 GB Storage </li>
+                    <li><i class="fa-solid fa-check text-green-600"></i>Unlimited Photos and Videos </li>
+                    <li><i class="fa-solid fa-check text-green-600"></i>Exclusive Support</li>
+                    <li><i class="fa-solid fa-check text-gray-900"></i>Custom Branding Strategy </li>
+                    <li><i class="fa-solid fa-check text-gray-900"></i>Free SEO Tools </li>
+                </ul>
+                <button class="h-13 w-50 bg-gray-700 text-white cursor-pointer hover:bg-blue-700">Join This Plan<i
+                        class="fa-solid fa-arrow-right"></i></button>
+            </div>
+
+            <div class="border-r-1 pt-10 text-center row-span-3 ">
+                <ul class="h-60  text-[25px] text-start pl-10 text-gray-700">
+                    <li><i class="fa-solid fa-check text-green-600"></i>300 GB Storage </li>
+                    <li><i class="fa-solid fa-check text-green-600"></i>Unlimited Photos and Videos </li>
+                    <li><i class="fa-solid fa-check text-green-600"></i>Exclusive Support</li>
+                    <li><i class="fa-solid fa-check text-green-600"></i>Custom Branding Strategy </li>
+                    <li><i class="fa-solid fa-check text-gray-900"></i>Free SEO Tools </li>
+                </ul>
+                <button class="h-13 w-50 bg-blue-700 text-white cursor-pointer hover:bg-blue-600">Join This Plan<i
+                        class="fa-solid fa-arrow-right"></i></button>
+            </div>
+
+            <div class=" pt-10 text-center row-span-3 ">
+                <ul class="h-60  text-[25px] text-start pl-10 text-gray-700">
+                    <li><i class="fa-solid fa-check text-green-600"></i>300 GB Storage </li>
+                    <li><i class="fa-solid fa-check text-green-600"></i>Unlimited Photos and Videos </li>
+                    <li><i class="fa-solid fa-check text-green-600"></i>Exclusive Support</li>
+                    <li><i class="fa-solid fa-check text-green-600"></i>Custom Branding Strategy </li>
+                    <li><i class="fa-solid fa-check text-green-600"></i>Free SEO Tools </li>
+                </ul>
+                <button class="h-13 w-50 bg-gray-700 text-white cursor-pointer hover:bg-blue-700">Join This Plan<i
+                        class="fa-solid fa-arrow-right"></i></button>
+            </div>
+
+        </div>
+        <div class=" h-25 w-full  absolute bottom-0">
+            <h1 class=" text-[40px] text-center font-semibold  text-black-950 leading-[60px]">
+                Looking for a company solution?
+            </h1>
+
+            <p class="   text-[16px] text-center  text-gray-600">
+                Contact our team to get a quote.
+            </p>
+        </div>
+    </section>
+    <!-- section-9........................................................................... -->
+    <section id="nine" class="h-250 w-full relative">
+
+        <div class="h-30 w-100 absolute top-20 text-[100px] font-black ml-130 text-blue-500 opacity-[0.1]">
+            BLOGS
+        </div>
+        <h1
+            class="h-40 w-150  absolute top-43 text-[59px] text-center font-semibold ml-100 text-black-950 bg-white opacity-[0.6] leading-[60px]">
+            Latest News & Articles From Our Blog
+        </h1>
+
+        <p class="h-40 w-150  absolute top-80 text-[16px] text-center ml-100 text-gray-600">
+            Lorem ipsum dolor sit amet,
+            consectetur adipiscing elit. In convallis tortor eros. Donec vitae tortor lacus. Phasellus aliquam ante in
+            maximus</p>
+
+        <div class="h-100 w-320 absolute top-110 left-8 flex gap-10">
+
+            <div class="h-100 w-100">
+                <div
+                    class="h-10 w-40 bg-blue-700 rounded-sm text-white text-center pt-2 font-semibold absolute top-5 left-5 z-[15]">
+                    Online Business</div>
+                <img src="./online.jpg" alt="" class="">
+                <div class=" h-10 flex items-center mt-3 gap-3 text-[gray] ">
+                    <i class="fa-solid fa-user text-gray-700 text-[16px]"></i>
+                    <h5>Musharof Chy</h5>
+                    <i class="fa-solid fa-calendar text-gray-700 text-[16px]">
+                    </i>
+                    <h5>25 Dec, 2025</h5>
+                </div>
+                <h1 class="text-[27px] font-semibold">Free advertising for your online business</h1>
+            </div>
+
+            <div class="h-100 w-100">
+                <div
+                    class="h-10 w-40 bg-blue-700 rounded-sm text-white text-center pt-2 font-semibold absolute top-5 left-115 z-[15]">
+                    Ui/Ux Design</div>
+                <img src="./ui----------.jpg" alt="" class="">
+                <div class=" h-10 flex items-center mt-3 gap-3 text-[gray] ">
+                    <i class="fa-solid fa-user text-gray-700 text-[16px]"></i>
+                    <h5>Musharof Chy</h5>
+                    <i class="fa-solid fa-calendar text-gray-700 text-[16px]">
+                    </i>
+                    <h5>19 Mar, 2025</h5>
+                </div>
+                <h1 class="text-[27px] font-semibold">9 simple ways to improve your design skills</h1>
+            </div>
+
+            <div class="h-100 w-100">
+                <div
+                    class="h-10 w-40 bg-blue-700 rounded-sm text-white text-center pt-2 font-semibold absolute top-5 right-54 z-[15]">
+                    Web Development</div>
+                <img src="./online.jpg" alt="" class="">
+                <div class=" h-10 flex items-center mt-3 gap-3 text-[gray] ">
+                    <i class="fa-solid fa-user text-gray-700 text-[16px]"></i>
+                    <h5>Musharof Chy</h5>
+                    <i class="fa-solid fa-calendar text-gray-700 text-[16px]">
+                    </i>
+                    <h5>15 Feb, 2025</h5>
+                </div>
+                <h1 class="text-[27px] font-semibold">Tips to quickly improve your coding speed.</h1>
+            </div>
+
+        </div>
+    </section>
+    <!-- section-10........................................................................... -->
+    <section id="ten" class="h-320 w-full relative">
+        <div id="support-div" class="h-[300px] w-[95%] border-t-1 border-b-1 border-gray-300 absolute top-10 left-10">
+            <div id="support" class="h-74 w-[550px] ">
+                <span class="h-30 text-[90px] font-bold text-center text-blue-500 opacity-[0.1] ml-17">SUPPORT</span>
+
+                <h1
+                    class="h-30 w-110  absolute top-20 left-18 text-[59px] text-left font-semibold  text-black-950 bg-white opacity-[0.6] leading-[60px]">
+                    Need Any Help? Say hello
+                </h1>
+                <p class="h-15 w-120 absolute bottom-5 left-18 text-[16px] text-left  text-gray-600">
+                    Lorem ipsum dolor sit amet,
+                    consectetur adipiscing elit. In convallis tortor eros. Donec vitae tortor lacus. Phasellus aliquam
+                    ante.</p>
+
+                <div id="support-2" class="h-74 w-[700px] absolute right-0 top-0 flex items-center ">
+                    <div class="h-1 w-40 bg-black absolute "></div>
+                    <div class=" h-15 w-100  text-[40px] font-semibold absolute right-20">
+                        <h1>info@gostartup.com</h1>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+        <div id="form-1" class="h-40 w-[94%]  absolute top-90 left-8 flex items-center justify-between">
+
+            <div id="email-1">
+                <h2 class="text-[27px] font-semibold">Email Address</h2>
+                <h3 class="text-gray-500 text-[20px] font-semibold">support@startup.com</h3>
+            </div>
+            <div id="number">
+                <h2 class="text-[27px] font-semibold">Phone Number</h2>
+                <h3 class="text-gray-500 text-[20px] font-semibold">+009 8754 3433 223</h3>
+            </div>
+            <div id="email-1">
+                <h2 class="text-[27px] font-semibold">Office Location</h2>
+                <h3 class="text-gray-500 text-[20px] font-semibold">76/A, Green valle, Califonia USA.</h3>
+            </div>
+            <div id="apps">
+                <i class="fa-brands fa-facebook-f text-[20px] cursor-pointer hover:text-blue-700 mr-6"></i>
+                <i class="fa-brands fa-x-twitter text-[20px] cursor-pointer hover:text-blue-700 mr-6"></i>
+                <i class="fa-brands fa-linkedin-in text-[20px] cursor-pointer hover:text-blue-700 mr-6"></i>
+                <i class="fa-brands fa-instagram text-[20px] cursor-pointer hover:text-blue-700 mr-10"></i>
+            </div>
+
+            <div id="form-2" class="h-150 w-[700px] absolute top-55 left-76 grid grid-cols-2 grid-rows-5">
+                <div class=" ">
+                    <label for="input-1" class="">Your Name </label> <br>
+                    <input id="input-1" type="text" placeholder="Full Name"
+                        class="h-[64px] w-[340px] border-b-1  outline-none ">
+                </div>
+                <div class=" ">
+                    <label for="input-2" class="">Email Address </label>
+                    <input id="input-2" type="email" placeholder="Email Address"
+                        class="h-[64px] w-[340px] border-b-1   outline-none ">
+                </div>
+                <div>
+                    <label for="input-3" class="  ">Phone (Optional)</label>
+                    <input id="input-3" type="number" placeholder="Phone Number"
+                        class="h-[64px] w-[340px] border-b-1  outline-none ">
+                </div>
+                <div>
+                    <label for="input-4">Subject </label>
+                    <input id="input-4" type="text" placeholder="Type Subject"
+                        class="h-[64px] w-[340px] border-b-1  outline-none ">
+                </div>
+                <div class=" col-span-2">
+                    <label for="input-5">Message</label>
+                    <input id="input-5" type="text" placeholder="Type Message"
+                        class="h-[137px] w-[680px] border-b-1  outline-none">
+                </div>
+                <div class=" text-gray-500 col-span-2 row-span-2 cursor-pointer">
+                    <input type="checkbox" class="mt-20"> <span class=" cursor-pointer hover:text-blue-700">I have read
+                        the terms of the Service & I accept Privacy Policy</span> <br>
+                    <button
+                        class="h-15 w-[700px] bg-blue-700 mt-18 text-white font-bold cursor-pointer hover:bg-blue-500">Send
+                        Message</button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- section-11........................................................................... -->
+    <section id="eleven" class="h-[260px] w-full relaive">
+
+        <div id="container-11"
+            class="h-[260px] w-[94%] bg-[#F5F7FE] absolute left-10">
+
+
+            <h1 class="w-150  text-[40px] font-bold absolute left-10 top-12 leading-13">
+                Looking for a collaboration? Get Started Today!
+            </h1>
+            <p class="text-gray-600  w-150 absolute left-10 bottom-16 text-base font-medium">Lorem ipsum dolor sit amet,
+                consectetur adipiscing elit.</p>
+            <button
+                class="h-15 w-60 bg-blue-700 text-white font-bold rounded-sm absolute right-20 top-25 cursor-pointer hover:bg-blue-500">Get
+                Started Now</button>
+
+        </div>
+
+    </section>
+    <!-- footer----------------------------------------------------------------------- -->
+    <footer class="h-[540px] w-full p-10 relative">
+        <div id="foot-container" class="h-90 w-325 border-b-1 border-gray-300 flex absolute top-20 right-4">
+
+            <div id="f-1" class="h-[250px] w-70">
+                <img src="./logo-light.svg" alt="" class="mt-10 ">
+                <p class="mt-8 text-[gray] text-[18px] font-medium">Lorem ipsum dolor sit amet, consectetur adipiscing
+                    elit.</p>
+                <div id="apps-2" class="mt-10 text-gray-500">
+                    <i class="fa-brands fa-facebook-f text-[20px] cursor-pointer hover:text-blue-700 mr-6"></i>
+                    <i class="fa-brands fa-x-twitter text-[20px] cursor-pointer hover:text-blue-700 mr-6"></i>
+                    <i class="fa-brands fa-linkedin-in text-[20px] cursor-pointer hover:text-blue-700 mr-6"></i>
+                    <i class="fa-brands fa-instagram text-[20px] cursor-pointer hover:text-blue-700 mr-10"></i>
+                </div>
+            </div>
+
+            <div id="f-2" class="h-90 w-50 p-10">
+                <h1 class="text-[30px] font-semibold ">Company</h1>
+                <ul class="text-[17px] text-[gray] font-medium mt-6 leading-10 ">
+                    <li class="cursor-pointer hover:text-blue-700">Home</li>
+                    <li class="cursor-pointer hover:text-blue-700">Product</li>
+                    <li class="cursor-pointer hover:text-blue-700">Career<div
+                            class="h-8 w-16 bg-blue-700 rounded-sm text-center pb-[-5] text-[13px] text-white font-semibold absolute top-49 left-93 cursor-pointer">
+                            Hiring</div>
+                    </li>
+                    <li class="cursor-pointer hover:text-blue-700">Pricing</li>
+                </ul>
+            </div>
+
+            <div id="f-3" class="h-90 w-50 p-10">
+                <h1 class="text-[30px] font-semibold ">Support</h1>
+                <ul class="text-[17px] text-[gray] font-medium mt-6 leading-10 ">
+                    <li class="cursor-pointer hover:text-blue-700">Company</li>
+                    <li class="cursor-pointer hover:text-blue-700">Press media</li>
+                    <li class="cursor-pointer hover:text-blue-700">Our Blog</li>
+                    <li class="cursor-pointer hover:text-blue-700">Contact Us</li>
+                </ul>
+            </div>
+
+            <div id="f-4" class="h-90 w-69 p-10">
+                <h1 class="text-[30px] font-semibold ">Get in Touch</h1>
+                <p class="text-[gray] text-[17px] mt-8">Toll Free Customer Care <br> <span
+                        class="text-black font-semibold cursor-pointer hover:text-blue-700">+(1) 123 456 7890</span></p>
+                <p class="text-[gray] text-[17px] mt-8">Need live support? <br> <span
+                        class="text-black font-semibold cursor-pointer hover:text-blue-700">support@domain.com</span>
+                </p>
+            </div>
+
+            <div id="f-5" class="h-90 w-89 p-10">
+                <h1 class="text-[30px] font-semibold ">Newsletter</h1>
+                <p class="text-[gray] text-[17px] mt-8">Subscribe to receive future updates <br> <span
+                        class="text-black font-semibold cursor-pointer hover:text-blue-700">+(1) 123 456 7890</span></p>
+                <div class="border-1 h-13 mt-7">
+                    <input type="email" placeholder="Email address"
+                        class="border-r-1 border-gray-300 h-13 w-58 outline-none ">
+                    <i class="fa-solid fa-paper-plane fa-rotate-by " style="--fa-rotate-angle: 43deg;"></i>
+                </div>
+            </div>
+        </div>
+
+ <div id="f-end" class=" h-19  w-335 absolute bottom-0 left-0">
+    <ul class="w-100  flex items-center justify-evenly font-medium text-[17px] text-[gray]">
+        <li class="cursor-pointer hover:text-blue-700">English</li>
+        <li class="cursor-pointer hover:text-blue-700">Privacy Policy</li>
+        <li class="cursor-pointer hover:text-blue-700">Support</li>
+    </ul>
+    <p class="absolute top-1 right-13 font-medium text-[17px] text-[gray] ">© 2025 Startup. All rights reserved</p>
+
+ </div>
+
+
+    </footer>
+
+
+
+
+    <script src="https://kit.fontawesome.com/7f7615103f.js" crossorigin="anonymous"></script>
+
+</body>
+
+</html
